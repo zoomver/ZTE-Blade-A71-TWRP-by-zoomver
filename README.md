@@ -1,0 +1,1 @@
+# ZTE-Blade-A71-TWRP-by-zoomver
